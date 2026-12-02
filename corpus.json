@@ -1,0 +1,17 @@
+{
+ "corpus": "pt/azores/acts",
+ "path": "portugal/azores/acts",
+ "acts": 134,
+ "future_branch": "futuro",
+ "publisher": "Diário da República (INCM)",
+ "name": "Região Autónoma dos Açores",
+ "code": "PT-20",
+ "language": "pt",
+ "coverage": "134 acts, 366 dated versions from 1984-01-23 to 2026-10-30",
+ "history": "in-force",
+ "history_from": "1984-01-23",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Diário da República (INCM).",
+ "in_force_trailer": "In-force"
+}
